@@ -96,7 +96,7 @@ article {
     margin-bottom: 20px;
     border-radius: 8px;
     transition: 0, 3s ease;
-    box-shadow: 0 4px 15px rgb(22, 22, 21);
+    box-shadow: 0 4px 15px rgb(92, 92, 36);
     backdrop-filter: blur(8px);
 }
 
@@ -106,7 +106,7 @@ article:hover {
 }
 
 article header {
-    background: blue;
+    background: rgb(228, 97, 184);
     color: #fafafa;
     padding: 15px;
     text-align: center;
